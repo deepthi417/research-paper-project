@@ -77,7 +77,9 @@ def run_full_pipeline(title, abstract):
         result['errors'].append(f"Classifier unavailable: {e}")
         return result
     except Exception as e:
-        result['errors'].append(f"Classification failed unexpectedly: {e}")
+        import traceback
+        result['errors'].append(f"Recommendation engine failed: {e}")
+        result['errors'].append(f"TRACEBACK: {traceback.format_exc()}")
         return result
 
     # --- Keywords ---
