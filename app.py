@@ -105,7 +105,9 @@ def run_full_pipeline(title, abstract):
             result['domain']['broad_domain'], result['domain']['subdomain']
         )
     except Exception as e:
+        import traceback
         result['errors'].append(f"Recommendation engine failed: {e}")
+        result['errors'].append(f"TRACEBACK: {traceback.format_exc()}")
 
     # --- Suggested project (Phase 6) ---
     if result['phase5'] is not None:
