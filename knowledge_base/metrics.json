@@ -1,0 +1,17 @@
+{
+  "accuracy": {"name": "Accuracy", "problem_types": ["Image Classification", "Text Classification"], "reason": "Overall correctness — most intuitive metric, but can be misleading on imbalanced classes."},
+  "precision": {"name": "Precision", "problem_types": ["Image Classification", "Text Classification", "Object Detection"], "reason": "Measures how many predicted-positive cases were actually correct — important when false positives are costly."},
+  "recall": {"name": "Recall", "problem_types": ["Image Classification", "Text Classification", "Object Detection"], "reason": "Measures how many actual positives were correctly found — important when missing a case is costly."},
+  "f1": {"name": "F1-score", "problem_types": ["Image Classification", "Text Classification"], "reason": "Harmonic mean of precision and recall — the metric to prioritize under class imbalance, as this project's own Phase 2 evaluation demonstrated."},
+  "roc_auc": {"name": "ROC-AUC", "problem_types": ["Image Classification", "Text Classification"], "reason": "Measures ranking quality across all classification thresholds, useful for binary/probabilistic classifiers."},
+  "confusion_matrix": {"name": "Confusion Matrix", "problem_types": ["Image Classification", "Text Classification"], "reason": "Shows exactly which classes are confused with which — directly how we diagnosed taxonomy overlap issues in Phases 2-3 of this project."},
+  "mae": {"name": "MAE (Mean Absolute Error)", "problem_types": ["Regression"], "reason": "Average magnitude of error, in the original units — easy to interpret, robust to outliers."},
+  "mse": {"name": "MSE (Mean Squared Error)", "problem_types": ["Regression"], "reason": "Penalizes larger errors more heavily than MAE — useful when large mistakes are especially costly."},
+  "rmse": {"name": "RMSE", "problem_types": ["Regression"], "reason": "Same units as the target variable, easier to interpret than MSE while still penalizing large errors."},
+  "r2": {"name": "R\u00b2", "problem_types": ["Regression"], "reason": "Proportion of variance explained by the model — standard for comparing regression model fit."},
+  "map": {"name": "mAP (mean Average Precision)", "problem_types": ["Object Detection"], "reason": "Standard detection metric combining precision/recall across confidence thresholds and object classes."},
+  "silhouette": {"name": "Silhouette Score", "problem_types": ["Clustering"], "reason": "Measures how well-separated clusters are, without needing ground-truth labels."},
+  "davies_bouldin": {"name": "Davies-Bouldin Index", "problem_types": ["Clustering"], "reason": "Lower values indicate better cluster separation; complements silhouette score."},
+  "bleu": {"name": "BLEU", "problem_types": ["Generative Modeling", "Sequence Modeling"], "reason": "Standard for evaluating generated text against reference text, common in translation/summarization."},
+  "perplexity": {"name": "Perplexity", "problem_types": ["Sequence Modeling", "Generative Modeling"], "reason": "Measures how well a language model predicts a sample — lower is better, standard for language modeling."}
+}

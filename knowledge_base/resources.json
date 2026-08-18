@@ -1,0 +1,18 @@
+{
+  "datasets": {
+    "generic": ["Kaggle", "UCI Machine Learning Repository", "Hugging Face Datasets"],
+    "by_data_type": {
+      "Image": ["Kaggle (image datasets)", "ImageNet", "Domain-specific image repositories (e.g. PlantVillage for crop/leaf imagery)"],
+      "Text": ["Hugging Face Datasets", "Kaggle (text/NLP datasets)", "arXiv metadata (as used in this project)"],
+      "Audio": ["Kaggle (audio datasets)", "Common Voice", "Freesound"],
+      "Time Series": ["UCI Machine Learning Repository", "Kaggle (time-series competitions)"],
+      "Graph/Network": ["Stanford SNAP dataset collection", "Open Graph Benchmark"],
+      "Tabular": ["UCI Machine Learning Repository", "Kaggle (tabular competitions)"]
+    }
+  },
+  "software": ["Python", "Jupyter Notebook", "VS Code", "Git"],
+  "hardware_rules": {
+    "deep_learning": {"cpu": "Recommended (any modern multi-core)", "ram": "16 GB or more", "gpu": "Recommended — training will be substantially slower on CPU-only, as this project's own Phase 3 experiments demonstrated"},
+    "classical_ml": {"cpu": "Recommended (any modern multi-core)", "ram": "8-16 GB", "gpu": "Not required"}
+  }
+}
